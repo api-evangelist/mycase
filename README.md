@@ -1,4 +1,4 @@
-# MyCase (mycase)
+# MyCase
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,122 +66,133 @@
 
 MyCase is a cloud-based legal practice and case management platform used by more than 18,000 law firms for matter management, contacts and companies, calendaring, events, tasks, documents, time tracking, billing and invoicing, payments via LawPay, lead intake, eSignature, and client communications through a secure portal. MyCase was acquired by AffiniPay (now 8am, LLC — which also owns LawPay, CasePeer, and Docketwise) in 2022. In late 2023 MyCase released a public Open API available exclusively on its Advanced tier, with documentation hosted at mycaseapi.stoplight.io. The Open API exposes the firm, cases, contacts, companies, case stages, events, tasks, documents, client relationships, and webhook subscriptions, and is positioned as the integration surface for third-party software vendors building on MyCase.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/mycase/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/mycase/refs/heads/main/apis.yml)
+**Areas:** Billing · Calendaring · Case Management · Client Portal · Document Management · Invoicing · Law Firms · Legal · Legal Practice Management · Legal Tech · Matter Management · Authentication
 
-## Scope
+## MyCase on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for MyCase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mycase/](https://apis.io/providers/mycase/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (8)
 
-- Billing
-- Calendaring
-- Case Management
-- Client Portal
-- Document Management
-- Invoicing
-- Law Firms
-- Legal
-- Legal Practice Management
-- LegalTech
-- Matter Management
-- OAuth 2.0
-- Payments
-- Practice Management
-- Time Tracking
-- Webhooks
+- [MyCase Webhooks](https://apis.io/apis/mycase/webhooks/) — MyCase Webhooks deliver event notifications when records change in the MyCase platform (for example case, event, task, and document lifecycle events).…
+- [MyCase Case Stages API](https://apis.io/apis/mycase/mycase-case-stages-api/) — Configured case stages for the firm.
+- [MyCase Cases API](https://apis.io/apis/mycase/mycase-cases-api/) — Cases (matters) for the firm, and case-scoped sub-resources.
+- [MyCase Companies API](https://apis.io/apis/mycase/mycase-companies-api/) — Companies visible to the authorized user.
+- [MyCase Contacts API](https://apis.io/apis/mycase/mycase-contacts-api/) — People and client relationships associated with cases.
+- [MyCase Documents API](https://apis.io/apis/mycase/mycase-documents-api/) — Documents and document folders associated with a case.
+- [MyCase Events API](https://apis.io/apis/mycase/mycase-events-api/) — Calendar events on the firm calendar.
+- [MyCase Firm API](https://apis.io/apis/mycase/mycase-firm-api/) — The authorized firm of the current API user.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### MyCase Open API
+GraphQL schemas.
 
-The MyCase Open API is a public REST/JSON API that lets MyCase Advanced-tier subscribers and their integration partners share data with the MyCase platform, programmatically trigger tasks or events, and build connected workflows. The API surface covers the authorized firm, cases, case stages, contacts, companies, client relationships, calendar events, tasks, documents and document folders, and time zones. Documentation is hosted on Stoplight at mycaseapi.stoplight.io. The API is available only to customers on the Advanced subscription tier; access must be requested through MyCase support and certified consultants are listed for implementation assistance.
+- [Moved to /providers/mycase/](https://apis.io/graphqls/mycase/mycase-graphql/)
 
-- **Human URL:** [https://mycaseapi.stoplight.io/](https://mycaseapi.stoplight.io/)
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Cases
-- Case Stages
-- Companies
-- Contacts
-- Documents
-- Events
-- Firm
-- Legal
-- Practice Management
-- REST
-- Tasks
+- [Mycase Agentic Access](https://apis.io/agentic-access/mycase/mycase-agentic-access/)
 
-#### Properties
+#### JSON-LD (1)
 
-- [Documentation](https://mycaseapi.stoplight.io/docs/mycase-api-documentation/k5xpc4jyhkom7-getting-started)
-- [Reference](https://mycaseapi.stoplight.io/)
-- [Support  Article](https://supportcenter.mycase.com/en/articles/9370198-open-api)
-- [OpenAPI](openapi/mycase-open-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/mycase-open-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/mycase-open-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Linked-data contexts for the provider's vocabulary.
 
-### MyCase Webhooks
+- [Mycase Context](https://apis.io/jsonld/mycase/mycase-context/)
 
-MyCase Webhooks deliver event notifications when records change in the MyCase platform (for example case, event, task, and document lifecycle events). Webhook subscriptions are documented alongside the Open API on Stoplight and are intended for integration partners that need near real-time triggers rather than polling the REST endpoints.
+#### Collections (8)
 
-- **Human URL:** [https://mycaseapi.stoplight.io/docs/mycase-api-documentation/fdtu5r8u47pku-webhooks](https://mycaseapi.stoplight.io/docs/mycase-api-documentation/fdtu5r8u47pku-webhooks)
+Postman and Open Collection request collections.
 
-#### Tags
+- [MyCase Open Case Stages API](https://apis.io/collections/mycase/open-mycase-case-stages-api/)
+- [MyCase Open Case Stages Cases API](https://apis.io/collections/mycase/open-mycase-cases-api/)
+- [MyCase Open Case Stages Companies API](https://apis.io/collections/mycase/open-mycase-companies-api/)
+- [MyCase Open Case Stages Contacts API](https://apis.io/collections/mycase/open-mycase-contacts-api/)
+- [MyCase Open Case Stages Documents API](https://apis.io/collections/mycase/open-mycase-documents-api/)
+- [MyCase Open Case Stages Events API](https://apis.io/collections/mycase/open-mycase-events-api/)
+- [MyCase Open Case Stages Firm API](https://apis.io/collections/mycase/open-mycase-firm-api/)
+- [MyCase Open API](https://apis.io/collections/mycase/open-mycase-open-api/)
 
-- Events
-- Legal
-- Notifications
-- Webhooks
+#### Governance rules (1)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://mycaseapi.stoplight.io/docs/mycase-api-documentation/fdtu5r8u47pku-webhooks)
-- [Postman Collection](collections/mycase-open-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/mycase-open-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [MyCase API Rules](https://apis.io/rules/mycase/mycase-rules/)
 
-## Common Properties
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mycase Authentication](https://apis.io/security/mycase/mycase-authentication/)
+- [Mycase Domain Security](https://apis.io/security/mycase/mycase-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.mycase.com/)
-- [Parent  Company](https://www.8am.com/)
-- [Affini Pay](https://www.affinipay.com/)
-- [Pricing](https://www.mycase.com/pricing/)
-- [Sign Up](https://www.mycase.com/lp/free-trial/)
-- [Login](https://auth.mycase.com/login)
-- [Portal](https://mycaseapi.stoplight.io/)
 - [Documentation](https://mycaseapi.stoplight.io/docs/mycase-api-documentation/k5xpc4jyhkom7-getting-started)
-- [Reference](https://mycaseapi.stoplight.io/)
+- [Pricing](https://www.mycase.com/pricing/)
 - [Support](https://supportcenter.mycase.com/)
-- [Support  Article](https://supportcenter.mycase.com/en/articles/9370198-open-api)
-- [Certified  Consultants](https://www.mycase.com/consultants/)
 - [Blog](https://www.mycase.com/blog/)
-- [News](https://www.mycase.com/news/)
-- [Webinars](https://www.mycase.com/webinars/)
-- [Case Studies](https://www.mycase.com/case-studies/)
-- [Customers](https://www.mycase.com/customers/)
-- [Integrations](https://www.mycase.com/integrations/)
-- [Mobile](https://www.mycase.com/features/mobile-app/)
-- [Privacy Policy](https://www.mycase.com/privacy-policy/)
-- [Terms of Service](https://www.mycase.com/terms-of-service/)
 - [Security](https://www.mycase.com/security/)
-- [Careers](https://www.8am.com/careers/)
-- [Git Hub](https://github.com/mycase)
-- [LinkedIn](https://www.linkedin.com/company/mycase-inc-)
-- [Twitter](https://twitter.com/mycaseinc)
-- [Facebook](https://www.facebook.com/mycaseinc)
-- [YouTube](https://www.youtube.com/user/MyCaseInc)
-- [JSON-LD](json-ld/mycase-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Spectral Rules](rules/mycase-rules.yml) — [Spectral](https://docs.stoplight.io/docs/spectral)
+- [Terms of service](https://www.mycase.com/terms-of-service/)
+- [Privacy policy](https://www.mycase.com/privacy-policy/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.0 |
+| Contract quality | 53.6 |
+| Contract governance | 11.4 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 27.6 |
+
+**Agent readiness 17.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 18.8** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mycase/](https://apis.io/providers/mycase/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MyCase: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mycase/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
