@@ -66,7 +66,7 @@
 
 MyCase is a cloud-based legal practice and case management platform used by more than 18,000 law firms for matter management, contacts and companies, calendaring, events, tasks, documents, time tracking, billing and invoicing, payments via LawPay, lead intake, eSignature, and client communications through a secure portal. MyCase was acquired by AffiniPay (now 8am, LLC — which also owns LawPay, CasePeer, and Docketwise) in 2022. In late 2023 MyCase released a public Open API available exclusively on its Advanced tier, with documentation hosted at mycaseapi.stoplight.io. The Open API exposes the firm, cases, contacts, companies, case stages, events, tasks, documents, client relationships, and webhook subscriptions, and is positioned as the integration surface for third-party software vendors building on MyCase.
 
-**Areas:** Billing · Calendaring · Case Management · Client Portal · Document Management · Invoicing · Law Firms · Legal · Legal Practice Management · Legal Tech · Matter Management · Authentication
+**Areas:** Billing · Calendaring · Case Management · Client Portal · Document Management · Invoicing · Law Firms · Legal · Legal Practice Management · Legal Tech · Matter Management · OAuth
 
 ## MyCase on APIs.io
 
@@ -87,17 +87,27 @@ Everything profiled for MyCase is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/mycase/](https://apis.io/graphqls/mycase/mycase-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mycase Agentic Access](https://apis.io/agentic-access/mycase/mycase-agentic-access/)
+- [MyCase Agentic Access](https://apis.io/agentic-access/mycase/mycase-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [Case](https://apis.io/schemas/mycase/mycase-case/)
+- [CaseStage](https://apis.io/schemas/mycase/mycase-case-stage/)
+- [ClientRelationship](https://apis.io/schemas/mycase/mycase-client-relationship/)
+- [ClientRelationshipInput](https://apis.io/schemas/mycase/mycase-client-relationship-input/)
+- [Company](https://apis.io/schemas/mycase/mycase-company/)
+- [Document](https://apis.io/schemas/mycase/mycase-document/)
+- [DocumentInput](https://apis.io/schemas/mycase/mycase-document-input/)
+- [DocumentsFolder](https://apis.io/schemas/mycase/mycase-documents-folder/)
+- [Event](https://apis.io/schemas/mycase/mycase-event/)
+- [EventInput](https://apis.io/schemas/mycase/mycase-event-input/)
+- [Firm](https://apis.io/schemas/mycase/mycase-firm/)
 
 #### JSON-LD (1)
 
@@ -118,6 +128,18 @@ Postman and Open Collection request collections.
 - [MyCase Open Case Stages Firm API](https://apis.io/collections/mycase/open-mycase-firm-api/)
 - [MyCase Open API](https://apis.io/collections/mycase/open-mycase-open-api/)
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [MyCase Case Stages Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-case-stages-api-phrasing-overlay/)
+- [MyCase Cases Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-cases-api-phrasing-overlay/)
+- [MyCase Companies Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-companies-api-phrasing-overlay/)
+- [MyCase Contacts Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-contacts-api-phrasing-overlay/)
+- [MyCase Documents Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-documents-api-phrasing-overlay/)
+- [MyCase Events Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-events-api-phrasing-overlay/)
+- [MyCase Firm Api Phrasing Overlay](https://apis.io/overlays/mycase/mycase-firm-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -128,8 +150,14 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mycase Authentication](https://apis.io/security/mycase/mycase-authentication/)
-- [Mycase Domain Security](https://apis.io/security/mycase/mycase-domain-security/)
+- [MyCase Authentication](https://apis.io/security/mycase/mycase-authentication/)
+- [MyCase Domain Security](https://apis.io/security/mycase/mycase-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [MyCase Plans Pricing](https://apis.io/plans/mycase/mycase-plans-pricing/)
 
 ## Where to find this API
 
@@ -137,27 +165,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.mycase.com/)
 - [Documentation](https://mycaseapi.stoplight.io/docs/mycase-api-documentation/k5xpc4jyhkom7-getting-started)
+- [Getting started](https://developers.8am.com/quickstart/quickstart)
 - [Pricing](https://www.mycase.com/pricing/)
 - [Support](https://supportcenter.mycase.com/)
 - [Blog](https://www.mycase.com/blog/)
-- [Security](https://www.mycase.com/security/)
-- [Terms of service](https://www.mycase.com/terms-of-service/)
+- [Security](https://www.mycase.com/features/security/)
 - [Privacy policy](https://www.mycase.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.0 |
-| Contract quality | 53.6 |
+| Discoverability | 66.1 |
+| Contract quality | 58.4 |
 | Contract governance | 11.4 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 27.6 |
+| Access clarity | 27.7 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,7 +195,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
@@ -180,6 +208,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.8** — Payments
 
